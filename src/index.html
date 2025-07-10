@@ -48,7 +48,7 @@
             <img src="../images/x_logo_L.png" alt="Logo de X" class="w-[285px] h-[255px]">
         </div>
         <div class="login-first-step">
-            <div class="login-step">
+            <div class="container-step">
                 <button class="self-start absolute top-33 left-170">
                     <img src="../images/close_icon.png" alt="close icon">
                 </button>
@@ -82,13 +82,13 @@
             </div>
         </div>
         <div class="login-second-step">
-            <div class="login-step">
+            <div class="container-step">
                 <button class="self-start absolute top-33 left-170">
                     <img src="../images/close_icon.png" alt="close icon">
                 </button>
                 <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
                 <h2 class="text-white font-bold text-[30px] my-[25px] self-start ml-[80px]">Entrez votre mot de passe</h2>
-                <div class="pb-[250px]">
+                <div class="pb-[250px] w-[440px]">
                     <input type="password" name="password" id="password" class="champ_container" placeholder="Mot de passe">
                     <a href="" class="text-[#1D9BF0] text-[13px] block">Mot de passe oublié ?</a>
                 </div>
@@ -96,6 +96,36 @@
                 <span class="text-[#71767B] mt-[10px] mb-[60px] w-[310px]">Vous n'avez pas de compte ? <a href=""
                         class="text-[#1D9BF0] underline decoration-[#1D9BF0]">Inscrivez-vous</a>
                 </span>
+            </div>
+        </div>
+        <div class="signin-step">
+            <div class="container-step">
+                <button class="self-start absolute top-33 left-170">
+                    <img src="../images/close_icon.png" alt="close icon">
+                </button>
+                <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
+                <h2 class="text-white font-bold text-[30px] my-[25px] self-start ml-[80px]">Créez votre compte</h2>
+                <div class="w-[440px]">
+                    <input type="" name="" id="" class="champ_container" placeholder="Nom et Prénom">
+                    <input type="" name="" id="" class="champ_container mt-[20px]" placeholder="Adresse mail">
+                    <a href="" class="text-[#1D9BF0] text-[13px] block text-end mt-[15px]">Utiliser un numéro de téléphone</a>
+                </div>
+                <h3 class="text-white font-bold text-[17px] my-[10px] self-start ml-[80px]">Date de naissance</h3>
+                <p class="text-[#71767B] mb-[20px] w-[440px] self-start text-[14px] ml-[80px]">Cette information ne sera pas affichée publiquement. Confirmez votre âge, 
+                    même si ce compte est pour une entreprise, un animal de compagnie ou autre chose.
+                </p>
+                <div class="flex mb-[100px] self-start ml-[80px]">
+                    <select class="border border-[#71767B] bg-black text-[#71767B] rounded w-[213px] h-[60px]">
+                        <option disabled selected>Mois</option>
+                    </select>
+                    <select class="border border-[#71767B] bg-black text-[#71767B] rounded mx-[10px] w-[100px]">
+                        <option disabled selected>Jour</option>
+                    </select>
+                    <select class="border border-[#71767B] bg-black text-[#71767B] rounded w-[100px]">
+                        <option disabled selected>Année</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-login-signin">Suivant</button>
             </div>
         </div>
     </main>
