@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="../js/main.js" defer></script>
     <link rel="stylesheet" href="../src/styles.css">
     <title>Bienvenue</title>
 </head>
@@ -27,7 +28,7 @@
                 <span class="text-[15px] font-normal text-white px-[5px]">OU</span>
                 <img src="../images/Line_Horizontal.png" alt="Line" class="inlines">
             </div>
-            <button class="bg-[#1D9BF0] w-[300px] h-[40px] rounded-[32px] my-[10px]">
+            <button id="btn-signup">
                 <span class="text-[15px] text-white font-bold">Créer un compte</span>
             </button>
             <p class="text-[#71767B] mt-[10px] mb-[60px] w-[300px]">En vous inscrivant, vous acceptez les
@@ -39,17 +40,16 @@
                     class="text-[#1D9BF0] decoration-[#1D9BF0] underline">Utilisation des cookies</a>.
             </p>
             <h3 class="text-white font-bold text-[17px] mb-[10px]">Vous avez déjà un compte ?</h3>
-            <button
-                class="text-[#1D9BF0] w-[300px] h-[40px] rounded-[32px] mt-[10px] mb-[40px] border border-solid border-[#71767B]">
+            <button id="btn-login">
                 <span class="text-[15px] text-[#1D9BF0] font-bold">Se connecter</span>
             </button>
         </section>
         <div class="w-[50%]">
             <img src="../images/x_logo_L.png" alt="Logo de X" class="w-[285px] h-[255px]">
         </div>
-        <div class="login-first-step">
-            <div class="container-step">
-                <button class="self-start absolute top-33 left-170">
+        <div id="login-first-step">
+            <form class="signup-form">
+                <button class="btn-close">
                     <img src="../images/close_icon.png" alt="close icon">
                 </button>
                 <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
@@ -69,45 +69,45 @@
                 </div>
                 <form action="" class="my-[15px]">
                     <input class="champ_container" type="email"
-                        id="mail" name="user_email" placeholder="Adresse mail" />
-                    <button class="btn-login-signin font-bold my-[20px]" type="submit">Suivant</button>
+                        id="loginUsermail" placeholder="Adresse mail" />
+                    <button class="btn-login-signin font-bold my-[20px]" id="btn-login-nextStep">Suivant</button>
                     <button
                         class="text-white font-bold w-[300px] h-[40px] rounded-[32px] mb-[40px] mt-[10px] border border-solid border-[#71767B]">Mot
                         de passe oublié ?
                     </button>
                 </form>
                 <span class="text-[#71767B] mt-[10px] mb-[60px] w-[310px]">Vous n'avez pas de compte ? <a href=""
-                        class="text-[#1D9BF0] underline decoration-[#1D9BF0]">Inscrivez-vous</a>
+                        class="text-[#1D9BF0] underline decoration-[#1D9BF0]" id="btn-signup">Inscrivez-vous</a>
                 </span>
-            </div>
+            </form>
         </div>
-        <div class="login-second-step">
-            <div class="container-step">
+        <div id="login-second-step">
+            <form class="signup-form">
                 <button class="self-start absolute top-33 left-170">
                     <img src="../images/close_icon.png" alt="close icon">
                 </button>
                 <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
                 <h2 class="text-white font-bold text-[30px] my-[25px] self-start ml-[80px]">Entrez votre mot de passe</h2>
                 <div class="pb-[250px] w-[440px]">
-                    <input type="password" name="password" id="password" class="champ_container" placeholder="Mot de passe">
+                    <input type="password" id="loginUserPassword" class="champ_container" placeholder="Mot de passe">
                     <a href="" class="text-[#1D9BF0] text-[13px] block">Mot de passe oublié ?</a>
                 </div>
-                <button type="submit" class="btn-login-signin font-bold">Se connecter</button>
+                <button type="submit" class="btn-login-signin font-bold" id="btn-connectedAccount">Se connecter</button>
                 <span class="text-[#71767B] mt-[10px] mb-[60px] w-[310px]">Vous n'avez pas de compte ? <a href=""
                         class="text-[#1D9BF0] underline decoration-[#1D9BF0]">Inscrivez-vous</a>
                 </span>
-            </div>
+            </form>
         </div>
-        <div class="signin-step">
-            <div class="container-step">
-                <button class="self-start absolute top-33 left-170">
+        <div id="signup-step">
+            <form class="signup-form">
+                <button class="btn-close">
                     <img src="../images/close_icon.png" alt="close icon">
                 </button>
                 <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
                 <h2 class="text-white font-bold text-[30px] my-[25px] self-start ml-[80px]">Créez votre compte</h2>
                 <div class="w-[440px]">
-                    <input type="" name="" id="" class="champ_container" placeholder="Nom et Prénom">
-                    <input type="" name="" id="" class="champ_container mt-[20px]" placeholder="Adresse mail">
+                    <input type="text" id="regUsername" class="champ_container" placeholder="Nom et Prénom" required>
+                    <input type="email" id="regUsermail" class="champ_container mt-[20px]" placeholder="Adresse mail" required>
                     <a href="" class="text-[#1D9BF0] text-[13px] block text-end mt-[15px]">Utiliser un numéro de téléphone</a>
                 </div>
                 <h3 class="text-white font-bold text-[17px] my-[10px] self-start ml-[80px]">Date de naissance</h3>
@@ -125,8 +125,25 @@
                         <option disabled selected>Année</option>
                     </select>
                 </div>
-                <button type="submit" class="btn-login-signin">Suivant</button>
-            </div>
+                <button class="btn-login-signin" id="btn-next-signStep">Suivant</button>
+            </form>
+        </div>
+        <div id="signup-second-step">
+            <form class="signup-form">
+                <button class="btn-close">
+                    <img src="../images/close_icon.png" alt="close icon">
+                </button>
+                <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
+                <h2 class="text-white font-bold text-[30px] my-[25px] self-start ml-[80px]">Creez un mot de passe</h2>
+                <div class="pb-[250px] w-[440px]">
+                    <input type="password" id="regPassword" class="champ_container" placeholder="Entrez le mot de passe">
+                    <input type="password" id="regPasswordConfirm" class="champ_container" placeholder="Confirmez le mot de passe">
+                </div>
+                <button type="submit" class="btn-login-signin font-bold" id="btn-addAccount">Suivant</button>
+                <span class="text-[#71767B] mt-[10px] mb-[60px] w-[310px]">Vous n'avez pas de compte ? <a href=""
+                        class="text-[#1D9BF0] underline decoration-[#1D9BF0]">Inscrivez-vous</a>
+                </span>
+            </form>
         </div>
     </main>
     <footer>
