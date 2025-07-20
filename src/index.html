@@ -1,13 +1,177 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="src/styles.css">
-    <title></title>
+    <script src="../js/main.js" defer></script>
+    <link rel="stylesheet" href="../src/styles.css">
+    <title>Bienvenue</title>
 </head>
-<body>
-    
+
+<body class="box-border p-0 m-0 bg-black">
+    <main class="relative flex flex-row-reverse w-full h-full px-[15%] py-[2.5%] justify-center items-center">
+        <section class="w-[50%] ml-[100px]">
+            <h1 class="text-white font-bold text-[64px] mb-[40px]">Ça se passe maintenant</h1>
+            <h2 class="text-white font-bold text-[30px] mb-[20px]">Inscrivez-vous.</h2>
+            <button class="btn-login-signin w-[300px]">
+                <img src="../images/google_logo.png" alt="Logo de Google">
+                S'inscrire avec Google
+            </button>
+            <button class="btn-login-signin w-[300px]">
+                <img src="../images/apple_logo_dark.png" alt="Logo de Apple">
+                S'inscrire avec Apple
+            </button>
+            <div>
+                <img src="../images/Line_Horizontal.png" alt="Line" class="inline">
+                <span class="text-[15px] font-normal text-white px-[5px]">OU</span>
+                <img src="../images/Line_Horizontal.png" alt="Line" class="inlines">
+            </div>
+            <button id="btn-signup">
+                <span class="text-[15px] text-white font-bold">Créer un compte</span>
+            </button>
+            <p class="text-[#71767B] mt-[10px] mb-[60px] w-[300px]">En vous inscrivant, vous acceptez les
+                <a href="https://x.com/tos" class="text-[#1D9BF0] underline decoration-[#1D9BF0]">Conditions
+                    d'utilisation</a> et la
+                <a href="https://x.com/privacy">Politique de confidentialité</a>
+                ,notamment l'
+                <a href="https://help.x.com/rules-and-policies/twitter-cookies"
+                    class="text-[#1D9BF0] decoration-[#1D9BF0] underline">Utilisation des cookies</a>.
+            </p>
+            <h3 class="text-white font-bold text-[17px] mb-[10px]">Vous avez déjà un compte ?</h3>
+            <button id="btn-login">
+                <span class="text-[15px] text-[#1D9BF0] font-bold">Se connecter</span>
+            </button>
+        </section>
+        <div class="w-[50%]">
+            <img src="../images/x_logo_L.png" alt="Logo de X" class="w-[285px] h-[255px]">
+        </div>
+        <div id="login-first-step">
+            <form class="signup-form">
+                <button class="btn-close">
+                    <img src="../images/close_icon.png" alt="close icon">
+                </button>
+                <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
+                <h2 class="text-white font-bold text-[30px] my-[25px]">Connectez-vous à X</h2>
+                <button class="btn-login-signin w-[300px]">
+                    <img src="../images/google_logo.png" alt="Logo de Google">
+                    <span class="text-[15px] font-normal">Se connecter avec Google</span>
+                </button>
+                <button class="btn-login-signin my-[15px] w-[300px]">
+                    <img src="../images/apple_logo_dark.png" alt="Logo de Apple">
+                    <span class="text-[15px] font-normal">Se connecter avec Apple</span>
+                </button>
+                <div>
+                    <img src="../images/Line_Horizontal.png" alt="Line" class="inline">
+                    <span class="text-[15px] font-normal text-white px-[5px]">OU</span>
+                    <img src="../images/Line_Horizontal.png" alt="Line" class="inline">
+                </div>
+                <form action="" class="my-[15px]">
+                    <input class="champ_container" type="email"
+                        id="loginUsermail" placeholder="Adresse mail" />
+                    <button class="btn-login-signin w-[300px] font-bold my-[20px]" id="btn-login-nextStep">Suivant</button>
+                    <button
+                        class="text-white font-bold w-[300px] h-[40px] rounded-[32px] mb-[40px] mt-[10px] border border-solid border-[#71767B]">Mot
+                        de passe oublié ?
+                    </button>
+                </form>
+                <span class="text-[#71767B] mt-[10px] mb-[60px] w-[310px]">Vous n'avez pas de compte ? <a href=""
+                        class="text-[#1D9BF0] underline decoration-[#1D9BF0]" id="btn-signup">Inscrivez-vous</a>
+                </span>
+            </form>
+        </div>
+        <div id="login-second-step">
+            <form class="signup-form">
+                <button class="self-start absolute top-33 left-170">
+                    <img src="../images/close_icon.png" alt="close icon">
+                </button>
+                <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
+                <h2 class="text-white font-bold text-[30px] my-[25px] self-start ml-[80px]">Entrez votre mot de passe</h2>
+                <div class="pb-[250px] w-[440px]">
+                    <input type="password" id="loginUserPassword" class="champ_container" placeholder="Mot de passe">
+                    <a href="" class="text-[#1D9BF0] text-[13px] block">Mot de passe oublié ?</a>
+                </div>
+                <button type="submit" class="btn-login-signin w-[300px] font-bold" id="btn-connectedAccount">Se connecter</button>
+                <span class="text-[#71767B] mt-[10px] mb-[60px] w-[310px]">Vous n'avez pas de compte ? <a href=""
+                        class="text-[#1D9BF0] underline decoration-[#1D9BF0]">Inscrivez-vous</a>
+                </span>
+            </form>
+        </div>
+        <div id="signup-step">
+            <form class="signup-form">
+                <button class="btn-close">
+                    <img src="../images/close_icon.png" alt="close icon">
+                </button>
+                <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
+                <h2 class="text-white font-bold text-[30px] my-[25px] self-start ml-[80px]">Créez votre compte</h2>
+                <div class="w-[440px]">
+                    <input type="text" id="regUsername" class="champ_container" placeholder="Nom et Prénom" required>
+                    <input type="email" id="regUsermail" class="champ_container mt-[20px]" placeholder="Adresse mail" required>
+                    <a href="" class="text-[#1D9BF0] text-[13px] block text-end mt-[15px]">Utiliser un numéro de téléphone</a>
+                </div>
+                <h3 class="text-white font-bold text-[17px] my-[10px] self-start ml-[80px]">Date de naissance</h3>
+                <p class="text-[#71767B] mb-[20px] w-[440px] self-start text-[14px] ml-[80px]">Cette information ne sera pas affichée publiquement. Confirmez votre âge, 
+                    même si ce compte est pour une entreprise, un animal de compagnie ou autre chose.
+                </p>
+                <div class="flex mb-[100px] self-start ml-[80px]">
+                    <select class="border border-[#333639] bg-black text-[#333639] rounded w-[213px] h-[60px]">
+                        <option disabled selected>Mois</option>
+                    </select>
+                    <select class="border border-[#333639] bg-black text-[#333639] rounded mx-[10px] w-[100px]">
+                        <option disabled selected>Jour</option>
+                    </select>
+                    <select class="border border-[#333639] bg-black text-[#333639] rounded w-[100px]">
+                        <option disabled selected>Année</option>
+                    </select>
+                </div>
+                <button class="btn-login-signin w-[300px]" id="btn-next-signStep">Suivant</button>
+            </form>
+        </div>
+        <div id="signup-second-step">
+            <form class="signup-form">
+                <button class="btn-close">
+                    <img src="../images/close_icon.png" alt="close icon">
+                </button>
+                <img src="../images/x_logo_S.png" alt="Logo de X" class="w-[30px] h-[30px]">
+                <h2 class="text-white font-bold text-[30px] my-[25px] self-start ml-[80px]">Creez un mot de passe</h2>
+                <div class="pb-[250px] w-[440px]">
+                    <input type="password" id="regPassword" class="champ_container" placeholder="Entrez le mot de passe">
+                    <input type="password" id="regPasswordConfirm" class="champ_container" placeholder="Confirmez le mot de passe">
+                </div>
+                <button type="submit" class="btn-login-signin w-[300px] font-bold" id="btn-addAccount">Suivant</button>
+                <span class="text-[#71767B] mt-[10px] mb-[60px] w-[310px]">Vous n'avez pas de compte ? <a href=""
+                        class="text-[#1D9BF0] underline decoration-[#1D9BF0]">Inscrivez-vous</a>
+                </span>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <a href="https://about.x.com/" class="footer-link">À propos</a>
+            <a href="https://help.x.com/using-x/download-the-x-app" class="footer-link">Télécharger l'application X</a>
+            <a href="https://grok.com/" class="footer-link">Grok</a>
+            <a href="https://help.x.com/" class="footer-link">Centre d'assistance</a>
+            <a href="https://x.com/tos" class="footer-link">Conditions d'utilisation</a>
+            <a href="https://x.com/privacy" class="footer-link">Politique de confidentialité</a>
+            <a href="https://support.x.com/articles/20170514" class="footer-link">Politique relative aux cookies</a>
+            <a href="https://help.x.com/resources/accessibility" class="footer-link">Accessibilité</a>
+            <a href="https://business.x.com/en/help/troubleshooting/how-twitter-ads-work.html?ref=web-twc-ao-gbl-adsinfo&utm_source=twc&utm_medium=web&utm_campaign=ao&utm_content=adsinfo"
+                class="footer-link">
+                Informations sur les publicités</a>
+            <a href="https://blog.x.com/" class="footer-link">Blog</a>
+            <a href="https://careers.x.com/" class="footer-link">Carrières</a>
+            <a href="https://about.x.com/press/brand-assets" class="footer-link">Ressources de la marque</a>
+            <a href="https://ads.x.com/?ref=gl-tw-tw-twitter-advertise" class="footer-link">Publicité</a>
+            <a href="https://marketing.x.com/" class="footer-link">Marketing</a>
+            <a href="https://business.x.com/?ref=web-twc-ao-gbl-twitterforbusiness&utm_source=twc&utm_medium=web&utm_campaign=ao&utm_content=twitterforbusiness"
+                class="footer-link">X pour les professionnels</a>
+            <a href="https://developer.x.com/" class="footer-link">Développeurs</a>
+            <a href="https://x.com/i/directory/profiles" class="footer-link">Répertoire</a>
+            <a href="https://x.com/settings" class="footer-link">¨Paramètres</a>
+        </div>
+        <span class="font-normal text-[11px] text-[#71767B] my-[15px]">&copy; 2025 X corp.</span>
+    </footer>
 </body>
+
 </html>
