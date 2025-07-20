@@ -148,4 +148,3 @@ document.getElementById("btn-connectedAccount")
             console.error("Erreur de connexion :", error.message);
         }
     });
-

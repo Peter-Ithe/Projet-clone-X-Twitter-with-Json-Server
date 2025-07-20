@@ -2,7 +2,6 @@
     background-color: white;
     display: flex;
     flex-direction: row;
-    width: 300px;
     height: 40px;
     align-items: center;
     justify-content: center;
@@ -100,6 +99,13 @@ footer {
     gap: 10px;
     font-size: 20px;
 }
+nav{  
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    width: 13%;
+}
 .menu img {
     width: 20px;
     height: 20px;
@@ -126,4 +132,58 @@ footer {
     margin-top: 10px;
     margin-bottom: 40px;
     border: #71767B solid 1px;
+}
+.userName {
+    font-weight: bold;
+    color: white;
+}
+.userMail {
+    color: #71767B;
+    font-size: 15px;
+}
+.tweet {
+    display: flex;
+    gap: 20px;
+    border: 1px solid #2F3336;
+    padding: 15px;
+}
+.tweet-content{
+    color: white;
+    width: 85%;
+}
+#input-tweet-content{
+    height: 50px;
+    width: 100%;
+    color: white;
+}
+#input-tweet-content::placeholder{
+    color: #6E767D;
+}
+.img-profile{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 100%;
+}
+.post-container{
+    padding: 15px;
+    border-left: 1px solid #2F3336;
+    border-right: 1px solid #2F3336;
+    gap: 15px;
+    display: flex;
+}
+.likes-container span{
+    color: #6E767D;
+    font-size: 13px;
+}
+.likes-container img {
+    width: 15px;
+    height: 15px;
+    object-fit: cover;
+}
+.likes-container{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 5px 0px;
 }
