@@ -60,7 +60,7 @@
             </div>
             <button class="btn-login-signin text-black w-[200px]">Poster</button>
             <div class="flex gap-4 items-center w-full">
-                <img src="../images/punisher.JPG" class="img-profile" alt="">
+                <img src="" class="img-profile" alt="">
                 <div class="flex flex-col w-[55%]">
                     <span class="userName"></span>
                     <span class="userMail"></span>
@@ -74,14 +74,17 @@
                 <button>Abonnements</button>
             </div>
             <div class="post-container">
-                <img src="../images/punisher.JPG" alt="Photo de profil" class="img-profile">
+                <img src="" alt="Photo de profil" class="img-profile">
                 <div class="w-[85%]">
                     <textarea id="input-tweet-content" placeholder="Quoi de neuf ?"></textarea>
                     <div class="w-full flex justify-end">
                         <button id="send-tweet" class="bg-white w-[100px] h-[40px] rounded-[32px] text-[15px]">Poster</button>
                     </div>
                     <div class="flex gap-4">
-                        <img src="../images/gallery_logo.png" alt="Galerie icone">
+                        <div>
+                            <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                            <img src="../images/gallery_logo.png" alt="Galerie icone" id="btn_gallery">
+                        </div>
                         <img src="../images/gif_logo.png" alt="Gif icone">
                         <img src="../images/sondage_logo.png" alt="Icone so,dage">
                         <img src="../images/stickers_logo.png" alt="Stickers icone">
@@ -90,20 +93,7 @@
                 </div>
             </div>
             <div id="tweet-container">
-                <div class="tweet">
-                    <img src="../images/punisher.JPG" alt="" class="img-profile">
-                    <div class="tweet-content">
-                        <span class="userName"></span>
-                        <p class="tweet-text-content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate soluta
-                            sed voluptas itaque a, placeat unde neque autem aspernatur aperiam in
-                            minus id vitae libero nemo nisi! Doloribus, architecto qui?</p>
-                        <img src="../images/punisher.JPG" alt="Image du tweet" class="tweet-image">
-                        <div class="likes-container">
-                            <img src="../images/like_logo.png" alt="logo like" class="w-[15px] h-[15px] object-cover">
-                            <span class="cptLikes">123</span>
-                        </div>
-                    </div>
-                </div>
+                
             </div>
         </section>
         <section class="w-[20%]">

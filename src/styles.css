@@ -187,3 +187,8 @@ nav{
     align-items: center;
     margin: 5px 0px;
 }
+.likes-images{
+    width: 15px;
+    height: 15px;
+    object-fit: cover;
+}
