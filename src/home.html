@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="../js/tweet.js" defer></script>
+    <link rel="stylesheet" href="../src/styles.css">
+    <title>X</title>
+</head>
+
+<body class="box-border p-0 m-0 bg-black">
+    <main class="flex w-full h-full mx-[20%]">
+        <nav>
+            <img src="../images/x_icon.png" alt="" class="w-[27px] mt-[20px]">
+            <div class="menu" id="home">
+                <img src="../images/home_icon.png" alt="">
+                <span>Accueil</span>
+            </div>
+            <div class="menu">
+                <img src="../images/search_icon.png" alt="">
+                <span>Explorer</span>
+            </div>
+            <div class="menu">
+                <img src="../images/notif_icon.png" alt="">
+                <span>Notifications</span>
+            </div>
+            <div class="menu">
+                <img src="../images/message_icon.png" alt="">
+                <span>Messages</span>
+            </div>
+            <div class="menu">
+                <img src="../images/grok_icon.png" alt="">
+                <span>Grok</span>
+            </div>
+            <div class="menu">
+                <img src="../images/signets_icon.png" alt="">
+                <span>Signets</span>
+            </div>
+            <div class="menu">
+                <img src="../images/community_icon.png" alt="">
+                <span>Communautés</span>
+            </div>
+            <div class="menu">
+                <img src="../images/x_icon1.png" alt="">
+                <span>Premium</span>
+            </div>
+            <div class="menu">
+                <img src="../images/thunder_icon.png" alt="">
+                <span>Organisations</span>
+            </div>
+            <div class="menu" id="profil">
+                <img src="../images/profil_icon.png" alt="">
+                <span>Profil</span>
+            </div>
+            <div class="menu">
+                <img src="../images/plus_icon.png" alt="">
+                <span>plus</span>
+            </div>
+            <button class="btn-login-signin text-black w-[200px]">Poster</button>
+            <div class="flex gap-4 items-center w-full">
+                <img src="" class="img-profile" alt="">
+                <div class="flex flex-col w-[55%]">
+                    <span class="userName"></span>
+                    <span class="userMail"></span>
+                </div>
+                <img src="../images/points.png" alt="" class="w-[14px] h-[3px] object-cover">
+            </div>
+        </nav>
+        <section class="w-[30%]">
+            <div class="flex text-white justify-around">
+                <button class="p-4 border-b-4 border-[#1D9BF0]">Pour vous</button>
+                <button>Abonnements</button>
+            </div>
+            <div class="post-container">
+                <img src="" alt="Photo de profil" class="img-profile">
+                <div class="w-[85%]">
+                    <textarea id="input-tweet-content" placeholder="Quoi de neuf ?"></textarea>
+                    <div class="w-full flex justify-end">
+                        <button id="send-tweet" class="bg-white w-[100px] h-[40px] rounded-[32px] text-[15px]">Poster</button>
+                    </div>
+                    <div class="flex gap-4">
+                        <div>
+                            <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                            <img src="../images/gallery_logo.png" alt="Galerie icone" id="btn_gallery">
+                        </div>
+                        <img src="../images/gif_logo.png" alt="Gif icone">
+                        <img src="../images/sondage_logo.png" alt="Icone so,dage">
+                        <img src="../images/stickers_logo.png" alt="Stickers icone">
+                        <img src="../images/event_logo.png" alt="Event icone">
+                    </div>
+                </div>
+            </div>
+            <div id="tweet-container">
+                
+            </div>
+        </section>
+        <section class="w-[20%]">
+
+        </section>
+    </main>
+</body>
+
+</html>
