@@ -153,7 +153,7 @@ nav{
 }
 #input-tweet-content{
     height: 50px;
-    width: 100%;
+    width: 77%;
     color: white;
 }
 #input-tweet-content::placeholder{
@@ -167,6 +167,7 @@ nav{
 }
 .post-container{
     padding: 15px;
+    margin-top: 65px;
     border-left: 1px solid #2F3336;
     border-right: 1px solid #2F3336;
     gap: 15px;
@@ -191,4 +192,14 @@ nav{
     width: 15px;
     height: 15px;
     object-fit: cover;
+}
+.searchbar{
+  background-image: url('../images/search_logo.png');
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: left center;
+  padding-left: 40px;
+}
+.searchbar::placeholder{
+    color: #E7E9EA;
 }

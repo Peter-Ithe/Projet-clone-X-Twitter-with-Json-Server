@@ -17,7 +17,7 @@ if (!currentUser) {
         ui_usermail[i].textContent = currentUser.email;
     }
     for (let i = 0; i < ui_userpicture.length; i++) {
-        ui_userpicture[i].src = currentUser.profilePicture;
+        ui_userpicture[i].src = currentUser.userImage;
     }
 }
 
@@ -26,7 +26,7 @@ const tweets_API_URL = "http://localhost:3000/tweets";
 
 //Fonction pour récupérer tous les tweets de l'utilisateur connecté
 async function chargerTweets() {
-    const res = await fetch(`${tweets_API_URL}?userId=${currentUser.id}&_sort=timestamp&_order=desc`);
+    const res = await fetch(`${tweets_API_URL}?_sort=createdAt&_order=desc`);
     const tweets = await res.json();
 
     const tweetList = document.getElementById("tweet-container");
@@ -68,8 +68,8 @@ async function chargerTweets() {
         // Données du tweet
         userName.textContent = currentUser.username;
         tweet_text_content.textContent = tweet.tweet_content;
-        img_profile.src = currentUser.profilePicture
-        tweet_image.src = tweet.media;
+        img_profile.src = currentUser.userImage
+        tweet_image.src = tweet.tweetImage;
         cptLikes.textContent = tweet.likes || "0";
     });
 }
@@ -103,16 +103,16 @@ send_tweet.addEventListener("click", async (e) => {
         });
     }
 
-    let imageBase64 = "";
+    let tweetImage = "";
     if (file) {
-        imageBase64 = await toBase64(file); // ✅ conversion base64
+        tweetImage = await toBase64(file); // ✅ conversion base64
     }
 
     //Création de l'object qui contiendra le corps de notre tweet
     const tweet = {
         userId: currentUser.id,
         tweet_content,
-        media: imageBase64,
+        media: tweetImage,
         profilePicture: currentUser.profilePicture,
         likes: "0",
         createdAt: new Date().toISOString()

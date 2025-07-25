@@ -5,6 +5,7 @@ const tweets_API_URL = "http://localhost:3000/tweets";
 const regUsermail = document.getElementById("regUsermail");
 const regUsername = document.getElementById("regUsername");
 const regPassword = document.getElementById("regPassword");
+const imageFiles = document.getElementById("fileInput");
 const regPasswordConfirm = document.getElementById("regPasswordConfirm");
 
 //Champs du formulaire de connexion
@@ -56,11 +57,11 @@ document.getElementById("btn-next-signStep")
     });
 
 // Fonction pour enregistrer l'utilisateur
-async function registerUser(username, email, password) {
+async function registerUser(username, email, password, userImage) {
     const response = await fetch(users_API_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ username, email, password })
+        body: JSON.stringify({ username, email, password, userImage })
     });
 
     if (!response.ok) {
@@ -80,6 +81,20 @@ document.getElementById("btn-addAccount")
         const usermail = regUsermail.value;
         const password = regPassword.value;
         const confirmPassword = regPasswordConfirm.value;
+        const file = imageFiles.files[0];
+
+        function toBase64(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => resolve(reader.result); // string base64
+                reader.onerror = reject;
+                reader.readAsDataURL(file);
+            });
+        }
+        let userImage = "";
+        if (file) {
+            userImage = await toBase64(file); // ✅ conversion base64
+        }
 
         if (password !== confirmPassword) {
             alert("Les mots de passe ne correspondent pas.");
@@ -87,7 +102,7 @@ document.getElementById("btn-addAccount")
         }
 
         try {
-            await registerUser(username, usermail, password);
+            await registerUser(username, usermail, password, userImage);
             // Tu peux ici cacher le formulaire ou rediriger
             document.getElementById("signup-second-step").style.display = "none";
 
@@ -121,6 +136,11 @@ document.getElementById("btn-login-nextStep")
         }
     })
 
+const btn_gallery = document.getElementById("btn_gallery");
+
+btn_gallery.addEventListener("click", () => {
+    imageFiles.click();
+})
 
 // Gestion de la connexion
 document.getElementById("btn-connectedAccount")
