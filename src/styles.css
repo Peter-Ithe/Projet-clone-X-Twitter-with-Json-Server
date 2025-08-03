@@ -99,6 +99,9 @@ footer {
     gap: 10px;
     font-size: 20px;
 }
+.menu:hover{
+    cursor: pointer;
+}
 nav{  
     color: white;
     display: flex;
@@ -202,4 +205,25 @@ nav{
 }
 .searchbar::placeholder{
     color: #E7E9EA;
+}
+#home{
+    width: 30%;
+    display: block;
+}
+#profil{
+    width: 30%;
+    display: none;
+}
+#photo-profil{
+    top: 60%;
+    margin-left: 20px;
+    position: absolute;
+    object-fit: cover;
+    border-radius: 100%;
+    width: 150px;
+    height: 150px;
+    border: 5px solid black;
+}
+.nav-profil{
+    color: #71767B;
 }

@@ -14,7 +14,7 @@
     <main class="flex w-full h-full justify-center">
         <nav>
             <img src="../images/x_icon.png" alt="" class="w-[27px] mt-[20px]">
-            <div class="menu" id="home">
+            <div class="menu" id="btnHome">
                 <img src="../images/home_icon.png" alt="">
                 <span>Accueil</span>
             </div>
@@ -50,7 +50,7 @@
                 <img src="../images/thunder_icon.png" alt="">
                 <span>Organisations</span>
             </div>
-            <div class="menu" id="profil">
+            <div class="menu" id="btnProfil">
                 <img src="../images/profil_icon.png" alt="">
                 <span>Profil</span>
             </div>
@@ -68,7 +68,7 @@
                 <img src="../images/points.png" alt="" class="w-[14px] h-[3px] object-cover">
             </div>
         </nav>
-        <section class="w-[30%]">
+        <section id="home">
             <div class="flex text-white justify-around border border-[#2F3336] fixed bg-black w-[30%]">
                 <button class="p-4 border-b-4 border-[#1D9BF0]">Pour vous</button>
                 <button>Abonnements</button>
@@ -78,7 +78,8 @@
                 <div class="w-[85%]">
                     <textarea id="input-tweet-content" placeholder="Quoi de neuf ?"></textarea>
                     <div class="w-full flex justify-end">
-                        <button id="send-tweet" class="bg-white w-[100px] h-[40px] rounded-[32px] text-[15px] absolute top-25">Poster</button>
+                        <button id="send-tweet"
+                            class="bg-white w-[100px] h-[40px] rounded-[32px] text-[15px] absolute top-25">Poster</button>
                     </div>
                     <div class="flex gap-4">
                         <div>
@@ -93,16 +94,47 @@
                 </div>
             </div>
             <div id="tweet-container">
+
+            </div>
+        </section>
+        <section id="profil">
+            <div class="flex w-full gap-[40px] items-center border border-[#2F3336] px-[30px]">
+                <img src="../images/back_icon.png" alt="Icone de retour" id="back-home" class="object-cover w-[15px] h-[15px]">
+                <div>
+                    <span class="userName text-[20px]"></span>
+                    <span class="text-[#71767B] block text-[13px]">posts</span>
+                </div>
+            </div>
+            <div class="w-full relative">
+                <img src="../images/cover_image.png" alt="Photo de couverture" class="h-[200px]" id="photo-couverture">
+                <img src="" alt="Photo de profil" class="img-profile" id="photo-profil">
+            </div>
+            <div class="flex justify-end items-center gap-2 my-[10px]">
+                <img src="../images/grok_icon.png" alt="" class="object-cover w-[30px] h-[30px] border border-[#71767B] p-[5px] rounded-[100%]">
+                <button class="text-white font-bold w-[150px] h-[30px] rounded-[32px] border border-solid border-[#71767B]" id="edit-profil">Edit profil</button>
+            </div>
+            <div class="my-[30px] flex justify-around">
+                <span class="nav-profil">Post</span>
+                <span class="nav-profil">Réponses</span>
+                <span class="nav-profil">Tweet marquants</span>
+                <span class="nav-profil">Articles</span>
+                <span class="nav-profil">Médias</span>
+                <span class="nav-profil">J'aime</span>
+            </div>
+            <div id="userTweet-container">
+
             </div>
         </section>
         <section class="w-[20%]">
-            <div class="border border-[#2F3336] w-[350px] h-[44px] ml-[30px] my-[20px] rounded-[32px] flex items-center px-[10px]">
+            <div
+                class="border border-[#2F3336] w-[350px] h-[44px] ml-[30px] my-[20px] rounded-[32px] flex items-center px-[10px]">
                 <input type="text" placeholder="Rechercher" class="searchbar">
             </div>
             <div class="border border-[#2F3336] w-[350px] h-[350px] ml-[30px] rounded-[10px] flex flex-col items-start">
                 <h2 class="font-bold text-[20px] text-white m-[15px]">Vous pourriez aimer</h2>
                 <div class="flex m-[15px] items-center">
-                    <img src="../images/images_tweets/2024_09_21_08_27_IMG_0717.JPG" alt="" class="rounded-full w-[50px] h-[50px] object-cover mr-[10px]">
+                    <img src="../images/images_tweets/2024_09_21_08_27_IMG_0717.JPG" alt=""
+                        class="rounded-full w-[50px] h-[50px] object-cover mr-[10px]">
                     <span>
                         <span class="font-bold text-[15px] text-white block">The puinisher Le vrai</span>
                         <span class="font-light text-[#71767B] text-[15px]">@the_punisher</span>
@@ -110,7 +142,8 @@
                     <button class="bg-white w-[77px] h-[32px] rounded-[32px] text-[15px] ml-[33px]">Suivre</button>
                 </div>
                 <div class="flex m-[15px] items-center">
-                    <img src="../images/grok_icon.png" alt="" class="rounded-full w-[50px] h-[50px] object-cover mr-[10px]">
+                    <img src="../images/grok_icon.png" alt=""
+                        class="rounded-full w-[50px] h-[50px] object-cover mr-[10px]">
                     <span>
                         <span class="font-bold text-[15px] text-white block">Grok Officiel</span>
                         <span class="font-light text-[#71767B] text-[15px]">@grok</span>
@@ -118,7 +151,8 @@
                     <button class="bg-white w-[77px] h-[32px] rounded-[32px] text-[15px] ml-[90px]">Suivre</button>
                 </div>
                 <div class="flex m-[15px] items-center">
-                    <img src="../images/google_logo.png" alt="" class="rounded-full w-[50px] h-[50px] object-cover mr-[10px]">
+                    <img src="../images/google_logo.png" alt=""
+                        class="rounded-full w-[50px] h-[50px] object-cover mr-[10px]">
                     <span>
                         <span class="font-bold text-[15px] text-white block">Google Officiel</span>
                         <span class="font-light text-[#71767B] text-[15px]">@google</span>
