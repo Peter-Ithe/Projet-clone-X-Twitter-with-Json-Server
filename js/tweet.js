@@ -16,6 +16,19 @@ btnProfil.addEventListener("click", (e) => {
     showProfil.style.display = "block";
 });
 
+//Bouton de déconnexion
+const btnLogout = document.getElementById("btnLogout");
+
+btnLogout.addEventListener("click", (e) => {
+    e.preventDefault();
+
+    // Supprimer l'utilisateur du localStorage
+    localStorage.removeItem("currentUser");
+
+    // Rediriger vers la page de connexion
+    window.location.href = "../src/index.html";
+});
+
 // Récupération du user connecté
 const currentUser = JSON.parse(localStorage
     .getItem("currentUser"));
@@ -48,8 +61,9 @@ async function chargerUserTweets() {
 
 
     const tweetList = document.getElementById("userTweet-container");
+    tweetList.innerHTML = "";
 
-    tweets.forEach(tweet => {
+    tweets.reverse().forEach(tweet => {
         const tweet_boite = document.createElement("div");
         const img_profile = document.createElement("img");
         const tweet_content = document.createElement("div")
@@ -103,8 +117,9 @@ async function chargerAllTweets() {
 
 
     const tweetList = document.getElementById("tweet-container");
+    tweetList.innerHTML = "";
 
-    tweets.forEach(tweet => {
+    tweets.reverse().forEach(tweet => {
 
         // Pour chaque tweet
         const user = users.find(u => u.id === tweet.userId);
@@ -151,7 +166,6 @@ async function chargerAllTweets() {
         cptLikes.textContent = tweet.likes || "0";
     });
 }
-
 
 const send_tweet = document.getElementById("send-tweet");
 const imageFiles = document.getElementById("fileInput");

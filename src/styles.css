@@ -227,3 +227,11 @@ nav{
 .nav-profil{
     color: #71767B;
 }
+#btnLogout{
+    width: 14px;
+    height: 3px;
+    object-fit: cover;
+}
+#btnLogout:hover{
+    cursor: pointer;
+}
